@@ -1,0 +1,10 @@
+streamlit>=1.40
+yfinance>=1.2
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+matplotlib>=3.8
+vaderSentiment>=3.3.2
+anthropic>=0.40
+openai>=1.50
+python-dotenv>=1.0

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --mint-canvas: #dff2e3;
+  --mint-canvas-deep: #d4ecd9;
+  --teal-capsule: #5f9ea2;
+  --teal-capsule-hover: #528e92;
+  --obsidian-card: #101318;
+  --obsidian-frame: #090c0f;
+}
+
+@layer base {
+  body {
+    background-color: var(--obsidian-frame);
+    color: #0f172a;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean custom range sliders matching Finova mint & teal palette */
+input[type="range"].finsight-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+input[type="range"].finsight-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #101318;
+  border: 2.5px solid #5f9ea2;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+input[type="range"].finsight-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
